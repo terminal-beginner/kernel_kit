@@ -71,3 +71,7 @@ This repo houses manifests, scripts, binaries, patches, build configs and prebui
 `-- scripts
     `-- *                                               -- extra scripts
 ```
+
+## Aston post-boot audit
+
+Copy `scripts/aston_runtime_audit.sh` to the device, then run as root (`su -c 'sh /data/local/tmp/aston_runtime_audit.sh'`). It reports RCU, memory pressure, ZRAM, CPU idle, UFS runtime PM, touch drivers, module vermagic and contextual kernel warnings. It does not flash, reboot, load modules or change settings. Review output before sharing; it can contain kernel diagnostics. A clean report alone does not prove ABI or recovery compatibility.
