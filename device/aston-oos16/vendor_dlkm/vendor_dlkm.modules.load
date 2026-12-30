@@ -487,7 +487,6 @@ hdcp_qseecom_dlkm.ko
 smcinvoke_dlkm.ko
 qrng_dlkm.ko
 nt36xxx-i2c.ko
-goodix_ts.ko
 atmel_mxt_ts.ko
 msm_video.ko
 msm_kgsl.ko
